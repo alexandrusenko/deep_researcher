@@ -1,0 +1,36 @@
+[project]
+name = "deep_researcher"
+version = "0.1.0"
+description = "Local Deep Research AI Agent"
+requires-python = ">=3.13"
+dependencies = [
+    "ddgs>=6.0.0",
+    "aiohttp>=3.11",
+    "trafilatura>=1.12",
+    "beautifulsoup4>=4.12",
+    "pydantic>=2.10",
+    "openai>=1.58",
+    "aiosqlite>=0.20",
+    "gradio>=5.0",
+    "loguru>=0.7",
+    "python-dotenv>=1.0",
+    "markdown>=3.5",
+    "aiogram>=3.13",
+]
+
+[project.optional-dependencies]
+dev = [
+    "pytest>=8.0",
+    "pytest-asyncio>=0.24",
+    "httpx>=0.27",
+]
+
+[project.scripts]
+deep_researcher = "deep_researcher.main:main"
+
+[tool.setuptools.packages.find]
+include = ["deep_researcher*"]
+
+[build-system]
+requires = ["setuptools>=68.0"]
+build-backend = "setuptools.build_meta"

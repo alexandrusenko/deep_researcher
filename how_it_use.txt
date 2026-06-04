@@ -1,0 +1,6 @@
+How to run:
+Mode	Command
+CLI research	python -m deep_researcher.main "your question"
+Web UI	python -m deep_researcher.main --web
+Telegram (token)	python -m deep_researcher.main --telegram <BOT_TOKEN>
+Telegram (env)	TELEGRAM_BOT_TOKEN=<token> python -m deep_researcher.main --telegram
